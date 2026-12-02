@@ -1,146 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="A simple nutrition awareness website for Anganwadi children, parents and caregivers.">
-<title>Little Steps | Anganwadi Nutrition Awareness</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student-friendly guide to balanced meals, hydration, and healthy food habits.">
+  <title>Diet & Nutrition Guide</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="nav">
-    <a class="brand" href="#home">🌱 Little <span>Steps</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#foods">Food Guide</a><a href="#ages">Age Guide</a>
-      <a href="#tips">Tips</a><a href="#quiz">Quiz</a><a href="#feedback">Feedback</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-<section class="hero" id="home">
-  <div class="hero-inner">
-    <div>
-      <span class="eyebrow">Group 11 • Community Project</span>
-      <h1>Healthy Food, <br>Happy Childhood!</h1>
-      <p>Simple diet and nutrition awareness for Anganwadi children, parents and caregivers. Learn about balanced meals, food groups and healthy habits.</p>
-      <div class="actions">
-        <a class="btn" href="#foods">Explore Nutrition</a>
-        <a class="btn secondary" href="#quiz">Take the Quiz</a>
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <a class="logo" href="#home">🥗 NutriGuide</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#food">Food Groups</a>
+        <a href="#habits">Healthy Habits</a>
+        <a href="#planner">Meal Planner</a>
+        <a href="#quiz">Quiz</a>
       </div>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">LEARN • EAT • FEEL GOOD</p>
+      <h1>Make healthy eating<br><span>simple every day.</span></h1>
+      <p>Explore balanced food choices, build healthy habits, and learn how nutrition supports your body.</p>
+      <a class="primary-btn" href="#food">Explore Nutrition</a>
     </div>
-    <div class="hero-art" aria-label="Illustration made with food symbols">
-      <div><div class="food-emoji">🍎 🥕 🥛<br>🍌 🥚 🥦</div><strong>Eat a variety of foods</strong><small>Small healthy habits make a big difference.</small></div>
-    </div>
-  </div>
-</section>
+    <div class="hero-badge">Small choices<br><strong>make a difference!</strong></div>
+  </header>
 
-<section class="container" id="about">
-  <div class="section-head"><h2>About This Project</h2><p>Supporting nutrition awareness through simple, easy-to-understand information.</p></div>
-  <div class="card">
-    <p>This website is an educational tool for families and Anganwadi workers. It introduces food groups, key nutrients and age-related feeding information for young children. It aims to encourage informed conversations about child nutrition and healthy growth.</p>
-  </div>
-</section>
+  <main>
+    <section class="section intro" id="about">
+      <p class="eyebrow">WELCOME TO NUTRIGUIDE</p>
+      <h2>Good nutrition starts with knowledge</h2>
+      <p class="section-lead">Nutrition is about giving your body a variety of foods and nutrients. There is no single perfect meal—balance, variety, and regular meals matter.</p>
+      <div class="stats">
+        <div><strong>Variety</strong><span>Choose different foods</span></div>
+        <div><strong>Balance</strong><span>Include different food groups</span></div>
+        <div><strong>Consistency</strong><span>Build habits step by step</span></div>
+      </div>
+    </section>
 
-<section class="container soft" id="foods">
-  <div class="section-head"><h2>Explore the Food Guide</h2><p>A balanced diet includes different kinds of foods. No single food provides every nutrient.</p></div>
-  <div class="grid">
-    <article class="card"><div class="emoji">🌾</div><h3>Grains & Cereals</h3><p>Rice, wheat, ragi, oats and other grains provide energy. Choose a variety of grains as part of meals.</p></article>
-    <article class="card"><div class="emoji">🥣</div><h3>Pulses & Protein Foods</h3><p>Dal, beans, peas, chickpeas, eggs, fish and other suitable foods help the body grow and repair tissues.</p></article>
-    <article class="card"><div class="emoji">🥬</div><h3>Vegetables</h3><p>Green leafy and other colourful vegetables provide vitamins, minerals and fibre.</p></article>
-    <article class="card"><div class="emoji">🍊</div><h3>Fruits</h3><p>Seasonal fruits provide vitamins, minerals and fibre. Offer age-appropriate, safely prepared pieces.</p></article>
-    <article class="card"><div class="emoji">🥛</div><h3>Milk & Dairy</h3><p>Milk, curd and other dairy foods provide calcium and protein. Use age-appropriate options.</p></article>
-    <article class="card"><div class="emoji">🥜</div><h3>Healthy Fats</h3><p>Small amounts of suitable oils, seeds or nut pastes can add energy. Avoid whole nuts for young children because of choking risk.</p></article>
-  </div>
-</section>
+    <section class="section tinted" id="food">
+      <p class="eyebrow">THE BASICS</p>
+      <h2>Know your food groups</h2>
+      <p class="section-lead">Each food group provides useful nutrients. Try to include a variety across your meals.</p>
+      <div class="food-grid">
+        <article class="food-card"><div class="food-icon">🌾</div><h3>Whole grains</h3><p>Rice, chapati, oats, and millets provide energy and fiber.</p></article>
+        <article class="food-card"><div class="food-icon">🥕</div><h3>Fruits & vegetables</h3><p>Offer vitamins, minerals, fiber, and variety in color and flavor.</p></article>
+        <article class="food-card"><div class="food-icon">🥛</div><h3>Calcium-rich foods</h3><p>Milk, curd, ragi, and fortified alternatives support bones and teeth.</p></article>
+        <article class="food-card"><div class="food-icon">🫘</div><h3>Protein foods</h3><p>Dal, beans, chickpeas, eggs, paneer, and nuts help the body grow and repair.</p></article>
+        <article class="food-card"><div class="food-icon">🥜</div><h3>Healthy fats</h3><p>Nuts, seeds, and suitable cooking oils provide energy and support body functions.</p></article>
+        <article class="food-card"><div class="food-icon">💧</div><h3>Water</h3><p>Water helps regulate body temperature and supports everyday body functions.</p></article>
+      </div>
+    </section>
 
-<section class="container" id="ages">
-  <div class="section-head"><h2>Age-wise Nutrition Awareness</h2><p>General information only. Each child has individual needs.</p></div>
-  <div class="age-grid">
-    <article class="age-card"><h3>👶 Birth to 6 Months</h3><p>Breast milk alone is recommended for the first 6 months where possible. Seek support from a qualified health worker if feeding is difficult or you have concerns.</p></article>
-    <article class="age-card"><h3>🥣 6 to 12 Months</h3><p>At around 6 months, introduce safe, soft, thick and nutritious complementary foods while continuing breastfeeding. Gradually increase variety and texture as the child develops.</p></article>
-    <article class="age-card"><h3>🧒 1 to 3 Years</h3><p>Offer a variety of family foods prepared in child-safe textures and suitable portions. Encourage regular meals and snacks, and let the child respond to hunger and fullness.</p></article>
-    <article class="age-card"><h3>🎒 3 to 6 Years</h3><p>Offer varied meals with grains, pulses or other protein foods, vegetables, fruits and suitable dairy foods. Encourage water, active play and regular meal routines.</p></article>
-  </div>
-  <div class="note"><strong>Important:</strong> Never give honey to a baby under 12 months. Avoid choking hazards such as whole nuts, whole grapes and hard raw pieces. Prepare food with clean hands, safe water and clean utensils. For a child's feeding, growth or health concerns, contact an Anganwadi worker, ASHA worker or qualified health professional.</div>
-</section>
+    <section class="section" id="habits">
+      <p class="eyebrow">EVERYDAY WELLNESS</p>
+      <h2>Healthy habits to practice</h2>
+      <div class="habit-layout">
+        <div class="habit-list">
+          <div class="habit"><span>01</span><p>Eat regular, balanced meals and enjoy a variety of foods.</p></div>
+          <div class="habit"><span>02</span><p>Include fruits and vegetables in your day.</p></div>
+          <div class="habit"><span>03</span><p>Drink water regularly, especially in hot weather and during activity.</p></div>
+          <div class="habit"><span>04</span><p>Get enough sleep and make time for enjoyable physical activity.</p></div>
+          <div class="habit"><span>05</span><p>Enjoy meals without labeling foods as “good” or “bad.”</p></div>
+        </div>
+        <aside class="tip-box"><div class="food-icon">🌱</div><h3>Remember</h3><p>Healthy eating is not about strict rules or skipping meals. It is about variety, nourishment, and habits that support your wellbeing.</p></aside>
+      </div>
+    </section>
 
-<section class="container soft" id="nutrients">
-  <div class="section-head"><h2>Important Nutrients</h2><p>Different nutrients support different functions in the body.</p></div>
-  <div class="grid">
-    <article class="card"><h3>🩸 Iron</h3><p>Helps the body make haemoglobin. Sources include pulses, beans, green leafy vegetables and iron-fortified foods.</p></article>
-    <article class="card"><h3>🦴 Calcium</h3><p>Supports healthy bones and teeth. Sources include milk, curd, ragi and some green vegetables.</p></article>
-    <article class="card"><h3>👀 Vitamin A</h3><p>Supports vision and normal immune function. Sources include carrots, pumpkin, leafy greens, eggs and other foods.</p></article>
-    <article class="card"><h3>🍋 Vitamin C</h3><p>Supports normal body functions and helps the body absorb iron from plant foods. Sources include guava, citrus fruits and tomatoes.</p></article>
-    <article class="card"><h3>💪 Protein</h3><p>Helps build and repair body tissues. Sources include dal, beans, peas, eggs, milk and other protein foods.</p></article>
-    <article class="card"><h3>⚡ Carbohydrates</h3><p>Provide energy for play, learning and daily activities. Sources include rice, wheat, millets, fruits and other grains.</p></article>
-  </div>
-</section>
+    <section class="section tinted" id="planner">
+      <p class="eyebrow">PLAN WITH VARIETY</p>
+      <h2>Sample balanced meal ideas</h2>
+      <p class="section-lead">Use these as inspiration. Choose foods that suit your preferences, culture, availability, and any guidance from your family or healthcare professional.</p>
+      <div class="meal-grid">
+        <article class="meal-card"><span>BREAKFAST</span><h3>Idli + sambar</h3><p>Add fruit or curd if you like.</p></article>
+        <article class="meal-card"><span>LUNCH</span><h3>Rice + dal + vegetables</h3><p>A familiar combination with variety.</p></article>
+        <article class="meal-card"><span>SNACK</span><h3>Fruit + handful of nuts</h3><p>Or choose another snack you enjoy.</p></article>
+        <article class="meal-card"><span>DINNER</span><h3>Chapati + chana curry</h3><p>Include vegetables or curd as available.</p></article>
+      </div>
+    </section>
 
-<section class="container" id="tips">
-  <div class="section-head"><h2>Healthy Habits for Families</h2><p>Simple practices can help make food safer and mealtimes positive.</p></div>
-  <div class="tips">
-    <div class="tip"><span>🧼</span><div><b>Wash hands</b><br>Wash hands with soap before preparing food and feeding children.</div></div>
-    <div class="tip"><span>🚰</span><div><b>Use safe water</b><br>Use clean, safe water for drinking and food preparation.</div></div>
-    <div class="tip"><span>🥗</span><div><b>Offer variety</b><br>Include different food groups across the day.</div></div>
-    <div class="tip"><span>⏰</span><div><b>Keep routines</b><br>Offer meals and snacks at regular, age-appropriate times.</div></div>
-    <div class="tip"><span>😊</span><div><b>Make mealtimes positive</b><br>Encourage children patiently; avoid forcing or pressuring them to eat.</div></div>
-    <div class="tip"><span>🏃</span><div><b>Play and sleep</b><br>Encourage active play and adequate sleep for the child's age.</div></div>
-  </div>
-</section>
+    <section class="section quiz-section" id="quiz">
+      <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+      <h2>Quick nutrition quiz</h2>
+      <div class="quiz-box">
+        <p class="question" id="question">Which nutrient helps the body grow and repair tissues?</p>
+        <div class="answers" id="answers">
+          <button class="answer" data-answer="0">Protein</button>
+          <button class="answer" data-answer="1">Water</button>
+          <button class="answer" data-answer="2">Fiber</button>
+        </div>
+        <p class="quiz-feedback" id="feedback" aria-live="polite"></p>
+        <button class="secondary-btn" id="nextBtn">Next question</button>
+        <p class="quiz-count" id="quizCount">Question 1 of 4</p>
+      </div>
+    </section>
+  </main>
 
-<section class="container soft" id="quiz">
-  <div class="section-head"><h2>Nutrition Knowledge Quiz</h2><p>Choose one answer for each question and check your score.</p></div>
-  <div class="quiz-box">
-    <form id="quiz-form">
-      <p class="question">1. Which food group includes dal and beans?</p>
-      <label class="option"><input type="radio" name="q1" value="a"> Protein foods</label>
-      <label class="option"><input type="radio" name="q1" value="b"> Sugary drinks</label>
-      <label class="option"><input type="radio" name="q1" value="c"> Sweets</label>
-      <p class="question">2. Which is a good habit before preparing food?</p>
-      <label class="option"><input type="radio" name="q2" value="a"> Skip handwashing</label>
-      <label class="option"><input type="radio" name="q2" value="b"> Wash hands with soap</label>
-      <label class="option"><input type="radio" name="q2" value="c"> Leave food uncovered</label>
-      <p class="question">3. When are complementary foods generally introduced?</p>
-      <label class="option"><input type="radio" name="q3" value="a"> From birth</label>
-      <label class="option"><input type="radio" name="q3" value="b"> Around 6 months</label>
-      <label class="option"><input type="radio" name="q3" value="c"> At 2 years only</label>
-      <p class="question">4. Which nutrient supports healthy bones and teeth?</p>
-      <label class="option"><input type="radio" name="q4" value="a"> Calcium</label>
-      <label class="option"><input type="radio" name="q4" value="b"> Caffeine</label>
-      <label class="option"><input type="radio" name="q4" value="c"> Added sugar</label>
-      <p class="question">5. What is a good approach to feeding a young child?</p>
-      <label class="option"><input type="radio" name="q5" value="a"> Force the child to finish everything</label>
-      <label class="option"><input type="radio" name="q5" value="b"> Offer suitable foods patiently and respond to hunger cues</label>
-      <label class="option"><input type="radio" name="q5" value="c"> Offer only one food every day</label>
-      <button class="btn" type="submit">Submit Quiz</button>
-      <button class="btn secondary" type="reset" id="reset-quiz">Try Again</button>
-      <div id="quiz-result" role="status" aria-live="polite"></div>
-    </form>
-  </div>
-</section>
-
-<section class="container" id="feedback">
-  <div class="section-head"><h2>Parent & Visitor Feedback</h2><p>Share your thoughts about this awareness website.</p></div>
-  <form id="feedback-form">
-    <label for="name">Your Name</label><input id="name" type="text" placeholder="Enter your name" required>
-    <label for="email">Email Address</label><input id="email" type="email" placeholder="Enter your email" required>
-    <label for="role">You are a</label>
-    <select id="role"><option>Parent / Caregiver</option><option>Anganwadi Worker</option><option>Student</option><option>Other</option></select>
-    <label for="message">Your Feedback</label><textarea id="message" placeholder="Write your feedback here..." required></textarea>
-    <button class="btn" type="submit">Submit Feedback</button>
-    <p class="small" id="feedback-result" role="status" aria-live="polite">Demo form: feedback is not sent or stored online.</p>
-  </form>
-</section>
-</main>
-
-<footer>
-  <p><strong>🌱 Little Steps – Diet & Nutrition Awareness Tool</strong></p>
-  <p>Group 11 • Community Project</p>
-  <p class="small">Educational awareness only. For individual child-feeding or health advice, consult a qualified health professional or local Anganwadi health team.</p>
-</footer>
-
-<script src="script.js"></script>
+  <footer>
+    <a class="logo" href="#home">🥗 NutriGuide</a>
+    <p>Learn about food. Build balanced habits. Take care of yourself.</p>
+    <small>Educational project only. This website does not provide personal medical or dietary advice.</small>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
